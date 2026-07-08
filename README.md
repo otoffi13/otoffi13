@@ -63,14 +63,6 @@ The project includes lexical analysis, parsing and execution of basic language c
 
 **Technologies:** Python, PLY, lexer, parser, interpreter design
 
----
-
-### Concurrent Programming in Java
-
-Collection of classic concurrency problems implemented in Java, including producer-consumer, dining philosophers, readers-writers and monitor-based synchronization tasks.
-
-**Technologies:** Java, threads, monitors, synchronization, wait/notify mechanisms
-
 ## Technologies
 
 ### Programming languages
