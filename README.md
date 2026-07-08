@@ -48,14 +48,6 @@ The goal of the project is to organise glucose, insulin, carbohydrate and activi
 
 ---
 
-### Smart Home MQTT System
-
-Java-based smart home simulation using MQTT communication between devices such as a temperature sensor and a thermostat.
-
-**Technologies:** Java, MQTT, Mosquitto, distributed communication, event-based systems
-
----
-
 ### Java RMI Academic System
 
 Distributed client-server application implemented with Java RMI for managing academic registration data.
